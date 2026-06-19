@@ -1,0 +1,5 @@
+CFBundleDisplayName = "手首で仙道";
+NSHealthShareUsageDescription = "修行体験と日次機縁の計算のため、ヘルスケアデータへのアクセスを許可してください。";
+NSHealthUpdateUsageDescription = "修行体験と日次機縁の計算のため、ヘルスケアデータへのアクセスを許可してください。";
+NSHealthClinicalHealthRecordsShareUsageDescription = "修行体験と日次機縁の計算のため、ヘルスケアデータへのアクセスを許可してください。";
+NSUserTrackingUsageDescription = "より関連性の高い広告を表示し、修行体験を向上させるために使用します。";

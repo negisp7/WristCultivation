@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "旋龟.png",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

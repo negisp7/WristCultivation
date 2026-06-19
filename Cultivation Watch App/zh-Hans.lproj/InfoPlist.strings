@@ -1,0 +1,4 @@
+CFBundleDisplayName = "腕上修仙";
+NSHealthShareUsageDescription = "允许访问你的健康数据，用于修仙玩法和计算每日机缘。";
+NSHealthUpdateUsageDescription = "允许访问你的健康数据，用于修仙玩法和计算每日机缘。";
+NSHealthClinicalHealthRecordsShareUsageDescription = "允许访问你的健康数据，用于修仙玩法和计算每日机缘。";

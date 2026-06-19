@@ -1,0 +1,808 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		3514B2562F39B7EB005BC8A8 /* Overview.md in Resources */ = {isa = PBXBuildFile; fileRef = 3514B2552F39B7EB005BC8A8 /* Overview.md */; };
+		35568B842F874A3E0006C379 /* 2.0版本产品需求文档.md in Resources */ = {isa = PBXBuildFile; fileRef = 35568B832F874A3E0006C379 /* 2.0版本产品需求文档.md */; };
+		35568B852F874A3E0006C379 /* 2.0版本产品需求文档.md in Resources */ = {isa = PBXBuildFile; fileRef = 35568B832F874A3E0006C379 /* 2.0版本产品需求文档.md */; };
+		357BCD172F5A8B1500486C45 /* 产品说明书.md in Resources */ = {isa = PBXBuildFile; fileRef = 357BCD162F5A8B1500486C45 /* 产品说明书.md */; };
+		3583B0D72F2B0AE20062B53A /* StoreKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3583B0D62F2B0AE20062B53A /* StoreKit.framework */; };
+		35D8525A2F0DF8590047C9B6 /* The Zenith Path Watch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 35D852592F0DF8590047C9B6 /* The Zenith Path Watch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		35D9AE4C2F4FEA94002A4FAE /* TECHNICAL_ARCHITECTURE.md in Resources */ = {isa = PBXBuildFile; fileRef = 35D9AE4B2F4FEA94002A4FAE /* TECHNICAL_ARCHITECTURE.md */; };
+		35D9AE4D2F4FEA94002A4FAE /* ANDROID_MIGRATION_DEV_GUIDE.md in Resources */ = {isa = PBXBuildFile; fileRef = 35D9AE4A2F4FEA94002A4FAE /* ANDROID_MIGRATION_DEV_GUIDE.md */; };
+		35D9AED02F519254002A4FAE /* GameConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35D9AECF2F519254002A4FAE /* GameConfig.swift */; };
+		35D9AED12F519254002A4FAE /* GameConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35D9AECF2F519254002A4FAE /* GameConfig.swift */; };
+		35E737C22F9091D3001D7DE1 /* 2.1 版本产品需求文档.md in Resources */ = {isa = PBXBuildFile; fileRef = 35E737C12F9091D3001D7DE1 /* 2.1 版本产品需求文档.md */; };
+		3BFA96BD92E6A6EE391579BF /* Pods_Cultivation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73F00CC58C9CFEDEA2D8DF57 /* Pods_Cultivation.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		35D8525B2F0DF8590047C9B6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 35D852442F0DF8570047C9B6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 35D852582F0DF8590047C9B6;
+			remoteInfo = "Cultivation Watch App";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		35D852692F0DF85A0047C9B6 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				35D8525A2F0DF8590047C9B6 /* The Zenith Path Watch.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		3514B2552F39B7EB005BC8A8 /* Overview.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Overview.md; sourceTree = "<group>"; };
+		35568B832F874A3E0006C379 /* 2.0版本产品需求文档.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "2.0版本产品需求文档.md"; sourceTree = "<group>"; };
+		357BCD162F5A8B1500486C45 /* 产品说明书.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "产品说明书.md"; sourceTree = "<group>"; };
+		3583B0D62F2B0AE20062B53A /* StoreKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = StoreKit.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.2.sdk/System/Library/Frameworks/StoreKit.framework; sourceTree = DEVELOPER_DIR; };
+		35D8524C2F0DF8580047C9B6 /* The Zenith Path.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "The Zenith Path.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		35D852592F0DF8590047C9B6 /* The Zenith Path Watch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "The Zenith Path Watch.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		35D9AE4A2F4FEA94002A4FAE /* ANDROID_MIGRATION_DEV_GUIDE.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = ANDROID_MIGRATION_DEV_GUIDE.md; sourceTree = "<group>"; };
+		35D9AE4B2F4FEA94002A4FAE /* TECHNICAL_ARCHITECTURE.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = TECHNICAL_ARCHITECTURE.md; sourceTree = "<group>"; };
+		35D9AECF2F519254002A4FAE /* GameConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameConfig.swift; sourceTree = "<group>"; };
+		35E737C12F9091D3001D7DE1 /* 2.1 版本产品需求文档.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "2.1 版本产品需求文档.md"; sourceTree = "<group>"; };
+		35E759C92F90C2CC001D7DE1 /* Pods.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = Pods.xcodeproj; sourceTree = "<group>"; };
+		59F7C492DCFCBCCA041D3629 /* Pods-Cultivation.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Cultivation.release.xcconfig"; path = "../../Pods/Target Support Files/Pods-Cultivation/Pods-Cultivation.release.xcconfig"; sourceTree = "<group>"; };
+		73F00CC58C9CFEDEA2D8DF57 /* Pods_Cultivation.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Cultivation.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		F6075BB9A788CAC431E529BA /* Pods-Cultivation.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Cultivation.debug.xcconfig"; path = "../../Pods/Target Support Files/Pods-Cultivation/Pods-Cultivation.debug.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		35E70FE02F8E500A001D7DE1 /* Exceptions for "Shared Resource" folder in "Cultivation Watch App" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"秘籍参悟/参悟_0.png",
+				"秘籍参悟/参悟_1.png",
+				"秘籍参悟/参悟_2.png",
+				"秘籍参悟/参悟_3.png",
+				"秘籍参悟/参悟_4.png",
+				"秘籍参悟/参悟_5.png",
+				"秘籍参悟/参悟_6.png",
+				"秘籍参悟/参悟_7.png",
+				"秘籍参悟/参悟_8.png",
+				"秘籍参悟/参悟_9.png",
+				"秘籍参悟/参悟_10.png",
+				"秘籍参悟/参悟_11.png",
+				"秘籍参悟/参悟_12.png",
+				"秘籍参悟/参悟_13.png",
+				"秘籍参悟/参悟_14.png",
+				"秘籍参悟/参悟_15.png",
+				"秘籍参悟/参悟_16.png",
+				"秘籍参悟/参悟_17.png",
+				"秘籍参悟/参悟_18.png",
+				"秘籍参悟/参悟_19.png",
+				"秘籍参悟/参悟_20.png",
+				"秘籍参悟/参悟_21.png",
+				"秘籍参悟/参悟_22.png",
+				"秘籍参悟/参悟_23.png",
+				"秘籍参悟/参悟_24.png",
+				"秘籍参悟/参悟_25.png",
+				"秘籍参悟/参悟_26.png",
+				"秘籍参悟/参悟_27.png",
+				"秘籍参悟/参悟_28.png",
+				"秘籍参悟/参悟_29.png",
+				"秘籍参悟/参悟_30.png",
+				"秘籍参悟/参悟_31.png",
+				"秘籍参悟/参悟_32.png",
+				"秘籍参悟/参悟_33.png",
+				"秘籍参悟/参悟_34.png",
+				"秘籍参悟/参悟_35.png",
+				"秘籍参悟/参悟_36.png",
+				"秘籍参悟/参悟_37.png",
+				"秘籍参悟/参悟_38.png",
+				"秘籍参悟/参悟_39.png",
+				"秘籍参悟/参悟_40.png",
+				"秘籍参悟/参悟_41.png",
+				"秘籍参悟/参悟_42.png",
+				"秘籍参悟/参悟_43.png",
+				"秘籍参悟/参悟_44.png",
+				"秘籍参悟/参悟_45.png",
+				"秘籍参悟/参悟_46.png",
+				"秘籍参悟/参悟_47.png",
+				"秘籍参悟/参悟_48.png",
+				"秘籍参悟/参悟_49.png",
+				"秘籍参悟/参悟_50.png",
+				"秘籍参悟/参悟_51.png",
+				"秘籍参悟/参悟_52.png",
+				"秘籍参悟/参悟_53.png",
+				"秘籍参悟/参悟_54.png",
+				"秘籍参悟/参悟_55.png",
+				"秘籍参悟/参悟_56.png",
+				"秘籍参悟/参悟_57.png",
+				"秘籍参悟/参悟_58.png",
+				"秘籍参悟/参悟_59.png",
+				"秘籍参悟/参悟_60.png",
+				"秘籍参悟/参悟_61.png",
+				"秘籍参悟/参悟_62.png",
+				"秘籍参悟/参悟_63.png",
+				"秘籍参悟/参悟_64.png",
+				"秘籍参悟/参悟_65.png",
+				"秘籍参悟/参悟_66.png",
+				"秘籍参悟/参悟_67.png",
+				"秘籍参悟/参悟_68.png",
+				"秘籍参悟/参悟_69.png",
+				"秘籍参悟/参悟_70.png",
+				"秘籍参悟/参悟_71.png",
+				"秘籍参悟/参悟_72.png",
+				"秘籍参悟/参悟_73.png",
+				"秘籍参悟/参悟_74.png",
+				"秘籍参悟/参悟.mp3",
+			);
+			target = 35D852582F0DF8590047C9B6 /* Cultivation Watch App */;
+		};
+		35E774722F90C6CE001D7DE1 /* Exceptions for "Cultivation" folder in "Cultivation" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 35D8524B2F0DF8580047C9B6 /* Cultivation */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		355693582F877CFA0006C379 /* Shared Resource */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				35E70FE02F8E500A001D7DE1 /* Exceptions for "Shared Resource" folder in "Cultivation Watch App" target */,
+			);
+			path = "Shared Resource";
+			sourceTree = "<group>";
+		};
+		35D8524E2F0DF8580047C9B6 /* Cultivation */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				35E774722F90C6CE001D7DE1 /* Exceptions for "Cultivation" folder in "Cultivation" target */,
+			);
+			path = Cultivation;
+			sourceTree = "<group>";
+		};
+		35D8525D2F0DF8590047C9B6 /* Cultivation Watch App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Cultivation Watch App";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		35D852492F0DF8580047C9B6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3583B0D72F2B0AE20062B53A /* StoreKit.framework in Frameworks */,
+				3BFA96BD92E6A6EE391579BF /* Pods_Cultivation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		35D852562F0DF8590047C9B6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3583B0D52F2B0AE20062B53A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				3583B0D62F2B0AE20062B53A /* StoreKit.framework */,
+				73F00CC58C9CFEDEA2D8DF57 /* Pods_Cultivation.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		35D852432F0DF8570047C9B6 = {
+			isa = PBXGroup;
+			children = (
+				35D9AECF2F519254002A4FAE /* GameConfig.swift */,
+				35D9AE4A2F4FEA94002A4FAE /* ANDROID_MIGRATION_DEV_GUIDE.md */,
+				357BCD162F5A8B1500486C45 /* 产品说明书.md */,
+				35568B832F874A3E0006C379 /* 2.0版本产品需求文档.md */,
+				35E737C12F9091D3001D7DE1 /* 2.1 版本产品需求文档.md */,
+				35D9AE4B2F4FEA94002A4FAE /* TECHNICAL_ARCHITECTURE.md */,
+				3514B2552F39B7EB005BC8A8 /* Overview.md */,
+				355693582F877CFA0006C379 /* Shared Resource */,
+				35D8524E2F0DF8580047C9B6 /* Cultivation */,
+				35D8525D2F0DF8590047C9B6 /* Cultivation Watch App */,
+				3583B0D52F2B0AE20062B53A /* Frameworks */,
+				35D8524D2F0DF8580047C9B6 /* Products */,
+				79C4F72F4352AFABFD42477A /* Pods */,
+			);
+			sourceTree = "<group>";
+		};
+		35D8524D2F0DF8580047C9B6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				35D8524C2F0DF8580047C9B6 /* The Zenith Path.app */,
+				35D852592F0DF8590047C9B6 /* The Zenith Path Watch.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		35E759FD2F90C2CC001D7DE1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		79C4F72F4352AFABFD42477A /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				F6075BB9A788CAC431E529BA /* Pods-Cultivation.debug.xcconfig */,
+				59F7C492DCFCBCCA041D3629 /* Pods-Cultivation.release.xcconfig */,
+			);
+			name = Pods;
+			path = Cultivation/Pods;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		35D8524B2F0DF8580047C9B6 /* Cultivation */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 35D8526A2F0DF85A0047C9B6 /* Build configuration list for PBXNativeTarget "Cultivation" */;
+			buildPhases = (
+				EF9B6F6509B998A3D7EAE090 /* [CP] Check Pods Manifest.lock */,
+				35D852482F0DF8580047C9B6 /* Sources */,
+				35D852492F0DF8580047C9B6 /* Frameworks */,
+				35D8524A2F0DF8580047C9B6 /* Resources */,
+				35D852692F0DF85A0047C9B6 /* Embed Watch Content */,
+				1CAE231AB9FDF443B266F483 /* [CP] Embed Pods Frameworks */,
+				C8E5D5C04BC991C30C8D498F /* [CP] Copy Pods Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				35D8525C2F0DF8590047C9B6 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				355693582F877CFA0006C379 /* Shared Resource */,
+				35D8524E2F0DF8580047C9B6 /* Cultivation */,
+			);
+			name = Cultivation;
+			productName = "The Zenith Path";
+			productReference = 35D8524C2F0DF8580047C9B6 /* The Zenith Path.app */;
+			productType = "com.apple.product-type.application";
+		};
+		35D852582F0DF8590047C9B6 /* Cultivation Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 35D852662F0DF85A0047C9B6 /* Build configuration list for PBXNativeTarget "Cultivation Watch App" */;
+			buildPhases = (
+				35D852552F0DF8590047C9B6 /* Sources */,
+				35D852562F0DF8590047C9B6 /* Frameworks */,
+				35D852572F0DF8590047C9B6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				355693582F877CFA0006C379 /* Shared Resource */,
+				35D8525D2F0DF8590047C9B6 /* Cultivation Watch App */,
+			);
+			name = "Cultivation Watch App";
+			productName = "The Zenith Path Watch";
+			productReference = 35D852592F0DF8590047C9B6 /* The Zenith Path Watch.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		35D852442F0DF8570047C9B6 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					35D8524B2F0DF8580047C9B6 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					35D852582F0DF8590047C9B6 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+				};
+			};
+			buildConfigurationList = 35D852472F0DF8570047C9B6 /* Build configuration list for PBXProject "Cultivation" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				"zh-Hans",
+				Base,
+				"zh-Hant",
+				ja,
+			);
+			mainGroup = 35D852432F0DF8570047C9B6;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 35D8524D2F0DF8580047C9B6 /* Products */;
+			projectDirPath = "";
+			projectReferences = (
+				{
+					ProductGroup = 35E759FD2F90C2CC001D7DE1 /* Products */;
+					ProjectRef = 35E759C92F90C2CC001D7DE1 /* Pods.xcodeproj */;
+				},
+			);
+			projectRoot = "";
+			targets = (
+				35D8524B2F0DF8580047C9B6 /* Cultivation */,
+				35D852582F0DF8590047C9B6 /* Cultivation Watch App */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		35D8524A2F0DF8580047C9B6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				35568B842F874A3E0006C379 /* 2.0版本产品需求文档.md in Resources */,
+				35D9AE4C2F4FEA94002A4FAE /* TECHNICAL_ARCHITECTURE.md in Resources */,
+				35D9AE4D2F4FEA94002A4FAE /* ANDROID_MIGRATION_DEV_GUIDE.md in Resources */,
+				357BCD172F5A8B1500486C45 /* 产品说明书.md in Resources */,
+				3514B2562F39B7EB005BC8A8 /* Overview.md in Resources */,
+				35E737C22F9091D3001D7DE1 /* 2.1 版本产品需求文档.md in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		35D852572F0DF8590047C9B6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				35568B852F874A3E0006C379 /* 2.0版本产品需求文档.md in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		1CAE231AB9FDF443B266F483 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Cultivation/Pods-Cultivation-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Cultivation/Pods-Cultivation-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Cultivation/Pods-Cultivation-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		C8E5D5C04BC991C30C8D498F /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Cultivation/Pods-Cultivation-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Cultivation/Pods-Cultivation-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Cultivation/Pods-Cultivation-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		EF9B6F6509B998A3D7EAE090 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Cultivation-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		35D852482F0DF8580047C9B6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				35D9AED12F519254002A4FAE /* GameConfig.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		35D852552F0DF8590047C9B6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				35D9AED02F519254002A4FAE /* GameConfig.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		35D8525C2F0DF8590047C9B6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 35D852582F0DF8590047C9B6 /* Cultivation Watch App */;
+			targetProxy = 35D8525B2F0DF8590047C9B6 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		35D852642F0DF85A0047C9B6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 3HSKBB5P83;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		35D852652F0DF85A0047C9B6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 3HSKBB5P83;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		35D852672F0DF85A0047C9B6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Cultivation Watch App/Cultivation Watch App.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = M7765FFWXW;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Cultivation-Watch-App-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "The Zenith Path";
+				INFOPLIST_KEY_NSHealthClinicalHealthRecordsShareUsageDescription = "Access your health data to retrieve your cultivation time";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Access your health data to save your cultivation time";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "Access your health data to save your cultivation time";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.10m.Cultivation;
+				INFOPLIST_KEY_WKRunsIndependentlyOfCompanionApp = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 2.3.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.10m.Cultivation.watchkitapp;
+				PRODUCT_NAME = "The Zenith Path Watch";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		35D852682F0DF85A0047C9B6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Cultivation Watch App/Cultivation Watch App.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = M7765FFWXW;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Cultivation-Watch-App-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "The Zenith Path";
+				INFOPLIST_KEY_NSHealthClinicalHealthRecordsShareUsageDescription = "Access your health data to retrieve your cultivation time";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Access your health data to save your cultivation time";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "Access your health data to save your cultivation time";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.10m.Cultivation;
+				INFOPLIST_KEY_WKRunsIndependentlyOfCompanionApp = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 2.3.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.10m.Cultivation.watchkitapp;
+				PRODUCT_NAME = "The Zenith Path Watch";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		35D8526B2F0DF85A0047C9B6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F6075BB9A788CAC431E529BA /* Pods-Cultivation.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Cultivation/Cultivation.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = M7765FFWXW;
+				ENABLE_PREVIEWS = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/Cultivation/Pods/BaiduMobAdSDK",
+				);
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Cultivation/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "The Zenith Path";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_NSHealthClinicalHealthRecordsShareUsageDescription = "Access your health data to retrieve your cultivation time";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Access your health data to save your cultivation time";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "Access your health data to save your cultivation time";
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "Used to provide more relevant ads and improve the cultivation experience.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 2.3.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.10m.Cultivation;
+				PRODUCT_NAME = "The Zenith Path";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "Cultivation/Cultivation-Bridging-Header.h";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		35D8526C2F0DF85A0047C9B6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 59F7C492DCFCBCCA041D3629 /* Pods-Cultivation.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Cultivation/Cultivation.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = M7765FFWXW;
+				ENABLE_PREVIEWS = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/Cultivation/Pods/BaiduMobAdSDK",
+				);
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Cultivation/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "The Zenith Path";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_NSHealthClinicalHealthRecordsShareUsageDescription = "Access your health data to retrieve your cultivation time";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Access your health data to save your cultivation time";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "Access your health data to save your cultivation time";
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "Used to provide more relevant ads and improve the cultivation experience.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 2.3.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.10m.Cultivation;
+				PRODUCT_NAME = "The Zenith Path";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "Cultivation/Cultivation-Bridging-Header.h";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		35D852472F0DF8570047C9B6 /* Build configuration list for PBXProject "Cultivation" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				35D852642F0DF85A0047C9B6 /* Debug */,
+				35D852652F0DF85A0047C9B6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		35D852662F0DF85A0047C9B6 /* Build configuration list for PBXNativeTarget "Cultivation Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				35D852672F0DF85A0047C9B6 /* Debug */,
+				35D852682F0DF85A0047C9B6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		35D8526A2F0DF85A0047C9B6 /* Build configuration list for PBXNativeTarget "Cultivation" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				35D8526B2F0DF85A0047C9B6 /* Debug */,
+				35D8526C2F0DF85A0047C9B6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 35D852442F0DF8570047C9B6 /* Project object */;
+}

@@ -1,0 +1,12 @@
+Alias: shimi
+MD5: 53:5A:EF:77:C2:9D:74:C0:46:D9:DD:D5:F2:FB:D9:47
+SHA1: 02:34:8A:9F:C7:CF:1B:52:DD:83:06:02:3D:67:D3:36:9E:18:F3:ED
+SHA-256: 18:92:67:A5:45:C6:6F:A5:B6:C5:BE:62:AB:58:D7:4B:3C:A5:D1:6C:CA:2E:AE:88:35:25:11:28:83:D5:48:24
+
+
+         storePassword "880918"
+                keyAlias "shimi"
+                keyPassword "880918"
+
+
+p12是通过jks生成的,信息是一样的

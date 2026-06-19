@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">腕上修仙</string>
+    <string name="title_app">腕上修仙</string>
+    <string name="title_cycle">系统记录：第 %1$d 世轮回</string>
+    <string name="action_start_scan">启动测灵程序</string>
+    <string name="label_root_detected">检测到先天灵根</string>
+    <string name="action_enter_path">踏入仙途</string>
+    <string name="action_reincarnate">重入轮回</string>
+    <string name="label_realm_progress">灵力进度</string>
+    <string name="action_run_task">执行任务</string>
+    <string name="title_end_of_life">这一世的终点</string>
+    <string name="action_start_tribulation">引动雷劫</string>
+    <string name="title_summary">生涯汇总</string>
+    <string name="label_result_success">羽化飞升</string>
+    <string name="label_result_failure">兵解转世</string>
+    <string name="action_next_life">开启下一世</string>
+    <string name="title_membership">仙途永享</string>
+    <string name="action_purchase">逆天改命 %1$s</string>
+    <string name="action_restore_purchase">恢复购买</string>
+    <string name="msg_daily_exhausted">今日机缘已尽，请明日再来</string>
+</resources>

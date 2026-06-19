@@ -1,0 +1,5 @@
+CFBundleDisplayName = "The Zenith Path";
+NSHealthShareUsageDescription = "Access your health data to support cultivation gameplay and calculate daily opportunities.";
+NSHealthUpdateUsageDescription = "Access your health data to support cultivation gameplay and calculate daily opportunities.";
+NSHealthClinicalHealthRecordsShareUsageDescription = "Access your health data to support cultivation gameplay and calculate daily opportunities.";
+NSUserTrackingUsageDescription = "Used to provide more relevant ads and improve the cultivation experience.";

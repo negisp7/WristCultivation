@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Wrist Cultivation</string>
+    <string name="title_app">Wrist Cultivation</string>
+    <string name="title_cycle">System Record: Cycle %1$d</string>
+    <string name="action_start_scan">Start Spirit Root Scan</string>
+    <string name="label_root_detected">Innate Spirit Root Detected</string>
+    <string name="action_enter_path">Step onto the Path</string>
+    <string name="action_reincarnate">Re-enter Reincarnation</string>
+    <string name="label_realm_progress">Qi Progress</string>
+    <string name="action_run_task">Run Task</string>
+    <string name="title_end_of_life">End of This Life</string>
+    <string name="action_start_tribulation">Invoke Thunder</string>
+    <string name="title_summary">Career Summary</string>
+    <string name="label_result_success">Ascended</string>
+    <string name="label_result_failure">Reincarnated</string>
+    <string name="action_next_life">Start Next Life</string>
+    <string name="title_membership">Eternal Path</string>
+    <string name="action_purchase">Rewrite Fate %1$s</string>
+    <string name="action_restore_purchase">Restore Purchases</string>
+    <string name="msg_daily_exhausted">All opportunities are exhausted today. Come back tomorrow.</string>
+</resources>
